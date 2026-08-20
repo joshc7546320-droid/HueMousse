@@ -1,0 +1,2 @@
+import Artwork from "./Artwork"; import WaitlistForm from "./WaitlistForm";
+export default function WaitlistBanner(){return <section className="banner-wrap container"><div className="banner"><Artwork src="/images/style-collage.png" alt="HueMousse style community collage" className="banner-art"/><div className="banner-copy"><h2>Be first in line.</h2><p>Join our waitlist and be the first to try HueMousse when we launch.</p><WaitlistForm variant="banner" buttonText="JOIN WAITLIST"/></div></div></section>}
